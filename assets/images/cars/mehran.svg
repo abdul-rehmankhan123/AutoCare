@@ -1,0 +1,22 @@
+<svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Car body -->
+  <path d="M 35 75 L 50 45 L 85 38 L 145 38 L 165 50 L 165 75 Z" fill="#4CAF50" stroke="#2E7D32" stroke-width="2"/>
+  
+  <!-- Windows -->
+  <rect x="58" y="50" width="28" height="18" fill="#87CEEB" opacity="0.7" rx="3"/>
+  <rect x="102" y="50" width="28" height="18" fill="#87CEEB" opacity="0.7" rx="3"/>
+  <rect x="138" y="55" width="18" height="12" fill="#87CEEB" opacity="0.7" rx="2"/>
+  
+  <!-- Wheels -->
+  <circle cx="52" cy="92" r="12" fill="#333333"/>
+  <circle cx="52" cy="92" r="8" fill="#555555"/>
+  <circle cx="148" cy="92" r="12" fill="#333333"/>
+  <circle cx="148" cy="92" r="8" fill="#555555"/>
+  
+  <!-- Bumper -->
+  <rect x="35" y="75" width="130" height="3" fill="#2E7D32"/>
+  
+  <!-- Headlights -->
+  <circle cx="35" cy="62" r="3" fill="#FFEB3B"/>
+  <circle cx="35" cy="70" r="3" fill="#FFEB3B"/>
+</svg>
